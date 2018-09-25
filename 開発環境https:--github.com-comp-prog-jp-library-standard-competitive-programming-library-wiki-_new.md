@@ -14,6 +14,4 @@ brew update && brew install clang-format
 でインストールできます。 (参考: http://yasuharu519.hatenablog.com/entry/2015/12/13/210825)
 
 ### 開発サイクル
-1. コードを変更して `git add` する
-2. `./travis-test.sh` を実行する
-3. 正常終了 (`OK` と出れば OK) したらコミットする
+[[開発の流れ]]
